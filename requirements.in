@@ -7,4 +7,4 @@ duckdb
 pytest
 httpx2
 
-mutmut==3.8.1
+mutmut==3.9.0
